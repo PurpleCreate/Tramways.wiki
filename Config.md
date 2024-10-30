@@ -29,3 +29,7 @@ Create: Tramways' configuration is stored in the JSON format. The JSON file can 
   }
 }
 ```
+
+## Announcers
+
+All available announcers can be found [here](https://speech.platform.bing.com/consumer/speech/synthesize/readaloud/voices/list?trustedclienttoken=6A5AA1D4EAFF4E9FB37E23D68491D6F4). You should use the `ShortName` property as the value for `announcer`.
