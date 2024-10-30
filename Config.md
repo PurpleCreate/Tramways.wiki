@@ -30,6 +30,38 @@ Create: Tramways' configuration is stored in the JSON format. The JSON file can 
 }
 ```
 
+## `trains` and `stations` map keys
+
+The keys in the `trains` and `stations` maps refer to the names of trains and stations, respectively. Keys can feature wildcards to select multiple trains or stations, as shown in the example default config.
+
 ## Announcers
 
 All available announcers can be found [here](https://speech.platform.bing.com/consumer/speech/synthesize/readaloud/voices/list?trustedclienttoken=6A5AA1D4EAFF4E9FB37E23D68491D6F4). You should use the `ShortName` property as the value for `announcer`.
+
+## Messages
+
+You may notice that the messages are given as arrays. This is because multiple messages can be specified for one to be picked out at random when it comes time to announce.
+
+### Message Types
+
+Here's a list of all available message types:
+- For trains:
+  - `PRE_TERMINUS_AT_STATION` - the train has arrived at the station, the next stop is the last
+  - `AT_STATION` - the train has arrived at the station
+  - `PRE_TERMINUS_AFTER_STATION` - the train has departed from a station, the next stop is the last
+  - `AFTER_STATION` - the train has departed from a station
+  - `AT_TERMINUS` - the train has arrived at the last stop
+- For stations:
+  - `WITHOUT_PLATFORM` - no wildcard was used in the schedule/the station is not multiplatform
+  - `WITH_PLATFORM` - a wildcard was used in the schedule and the platform number/letter is known
+
+### Message Placeholders
+
+Within each message, placeholders that look like `$this` are used. Here's all of the available placeholders:
+- For trains:
+  - `current`, `next`, `end` - the station name or alias of the current, next, or final stop
+  - `current_extra`, `next_extra`, `end_extra` - the extra field for the current, next, or final stop (intended for "change here for" announcements)
+- For stations:
+  - `train_name` - the name of the train
+  - `destination` - the train's final destination
+  - `platform` - the platform that the train is arriving on
