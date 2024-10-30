@@ -61,6 +61,7 @@ Within each message, placeholders that look like `$this` are used. Here's all of
 - For trains:
   - `current`, `next`, `end` - the station name or alias of the current, next, or final stop
   - `current_extra`, `next_extra`, `end_extra` - the extra field for the current, next, or final stop (intended for "change here for" announcements)
+  - `train_name` - ***[coming in next release]*** the train's name
 - For stations:
   - `train_name` - the name of the train
   - `destination` - the train's final destination
