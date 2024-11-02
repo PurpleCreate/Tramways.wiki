@@ -15,8 +15,6 @@
 
 ## Railway Sign
 
-***[coming in next release]***
-
 ![image](https://github.com/user-attachments/assets/dd4a19a9-2d61-4f33-8bb8-e8893bc69a92)
 
 - Tram Sign
