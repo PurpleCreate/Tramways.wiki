@@ -33,4 +33,4 @@ When retexturing Station Name Signs, you may want to override the default text c
   - `red`
   - `black`
 - `offset` - the text's offset
-- `width` - the max width of a line of text ***[will likely be removed in a future update]***
+- `width` - the max width of a line of text ***[removed in 0.1.3, will be set to 80 or 160 (for extended signs)]***
