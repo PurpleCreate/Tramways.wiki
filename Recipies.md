@@ -20,6 +20,11 @@
 - Tram Sign
 - Red Dye
 
+## Auxiliary Rail Sign
+
+- Tram Sign
+- Yellow Dye
+
 ## Tram Signal
 
 ![image](https://github.com/user-attachments/assets/9bba43b9-1be0-46a4-88b1-64ef5a221f64)

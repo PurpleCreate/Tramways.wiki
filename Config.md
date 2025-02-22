@@ -57,13 +57,31 @@ Here's a list of all available message types:
 
 ### Message Placeholders
 
-Within each message, placeholders that look like `$this` are used. Here's all of the available placeholders:
+Within each message, placeholders that look like `$this` or `${this}` are used. Here's all of the available placeholders:
 - For trains:
   - `current`, `next`, `end` - the station name or alias of the current, next, or final stop
   - `current_extra`, `next_extra`, `end_extra` - the extra field for the current, next, or final stop (intended for "change here for" announcements)
   - `train_name` - the train's name
   - `train_length` - the amount of carriages in a train
+  - **Create Railways Navigator**
+    - `crn:group`, `crn:line` - the group or line of the train
+    - `crn:arrival_time`, `crn:departure_time` - the arrival or departure time for the train, formatted as `HH:MM`
+    - `crn:arrival_time_hours`, `crn:arrival_time_mins`, `crn:departure_time_hours`, `crn:departure_time_mins` - individual time components for arrival and departure times
 - For stations:
   - *all train placeholders, and:*
   - `destination` - the train's final destination (alias of `end`)
   - `platform` - the platform that the train is arriving on
+
+### Advanced Syntax (for custom audio)
+
+Instead of using strings in the messages array, you can use objects formatted like this:
+```json
+{
+  "type": "files",
+  "message": ["myresources:this_is.mp3", "myresources:${current}.mp3", ...]
+}
+```
+
+The strings in the array refer to a file in a resource pack. When specifying files, it is important to include the file extension (supported extensions are .mp3 and .ogg). It is also important to remember that Tramways will look from the root of the pack's namespace (`assets/myresources`, not something like `assets/myresources/sounds`).
+
+Like TTS announcements, file names can include placeholders. Please note that: the value that the placeholder gets replaced by will be cleaned up (i.e. will be made lowercase and any characters that aren't `a-z`, `0-9`, `_`, `.`, `/`, or `-` will be replaced with `_`). Also, it is recommended to use the `${placeholder}` syntax in file names to avoid including any part after the placeholder in the placeholder name.
