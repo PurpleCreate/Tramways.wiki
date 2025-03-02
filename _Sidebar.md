@@ -1,0 +1,5 @@
+- [Config](https://github.com/PurpleCreate/Tramways/wiki/Config)
+- [Recipies](https://github.com/PurpleCreate/Tramways/wiki/Recipies)
+- [Resource Packs](https://github.com/PurpleCreate/Tramways/wiki/Resource-Packs)
+- Developer
+  - [Custom Announcement Placeholders](https://github.com/PurpleCreate/Tramways/wiki/Custom-Announcement-Placeholders)
