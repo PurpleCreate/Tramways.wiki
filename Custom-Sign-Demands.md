@@ -1,3 +1,6 @@
+> [!NOTE]
+> If you think the sign demand you are creating would be a good fit for Create: Tramways, you could submit a pull request. Please ask in the Discord or Issues before submitting the feature.
+
 You will need to either extend the `SignDemand` class or the `AuxSignDemand` class, depending on whether you are creating a tram/railway sign (a sign that is bound to the track) or an auxiliary sign (a sign that is not bound to the track).
 
 After writing your implementation, you must register your sign demand using `SignDemand.register` (even if you are extending `AuxSignDemand`). Put this registration in a common (runs on both server and client) initialisation method.

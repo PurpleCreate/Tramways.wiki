@@ -1,3 +1,6 @@
+> [!NOTE]
+> If you think the announcement placeholders you are creating would be a good fit for Create: Tramways (whether they pull info from Create, an existing compat, or even a new compat), you could submit a pull request. Please ask in the Discord or Issues before submitting the feature.
+
 ## For trains
 
 You will need to implement the `getProperties` method from the [`TrainInfo.PropertyGetter`](https://github.com/PurpleCreate/Tramways/blob/859310008c9a11d986d7f253aa2fc0bdbe3cebc3/common/src/main/java/purplecreate/tramways/content/announcements/info/TrainInfo.java#L127) interface. You are supplied with an instance of [`Train`](https://github.com/Creators-of-Create/Create/blob/mc1.20.1/dev/src/main/java/com/simibubi/create/content/trains/entity/Train.java) and you should return a map (where the keys and values are strings). Important: you should not prepend a prefix here, this is done for you.
