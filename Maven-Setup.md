@@ -8,13 +8,13 @@
 2. Add Create: Tramways as a dependency:
    - Common (for multiloader setups)
      ```gradle
-     modCompileOnly("purplecreate.tramways:tramways-common:0.3.2-mc1.20.1-common")
+     modCompileOnly("purplecreate.tramways:tramways-common:0.3.3-mc1.20.1-common")
      ```
    - Fabric
      ```gradle
-     modCompileOnly("purplecreate.tramways:tramways-fabric:0.3.2-mc1.20.1-fabric")
+     modCompileOnly("purplecreate.tramways:tramways-fabric:0.3.3-mc1.20.1-fabric")
      ```
    - Forge
      ```gradle
-     modCompileOnly("purplecreate.tramways:tramways-forge:0.3.2-mc1.20.1-forge")
+     modCompileOnly("purplecreate.tramways:tramways-forge:0.3.3-mc1.20.1-forge")
      ```
