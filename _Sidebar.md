@@ -1,4 +1,3 @@
-- [Config](https://github.com/PurpleCreate/Tramways/wiki/Config)
 - [Recipies](https://github.com/PurpleCreate/Tramways/wiki/Recipies)
 - [FAQ](https://github.com/PurpleCreate/Tramways/wiki/FAQ)
 - Developer
